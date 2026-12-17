@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Minha Primeira Página</title>
+</head>
+<body>
+ <h1>kleydsonlucas</h1>
+ <p>Esta é a minha primeira página HTML.</p>
+ <img src="https://www.exemplo.com/imagem.jpg"
+ alt="Descrição da imagem">
+ <a href="https://www.google.com">
+ Acessar um site
+ </a>
+</body>
+</html>

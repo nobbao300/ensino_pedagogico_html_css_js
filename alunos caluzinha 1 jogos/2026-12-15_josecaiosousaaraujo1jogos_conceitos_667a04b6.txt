@@ -1,0 +1,1 @@
+Html é o corpo do site, css é o visual do site e Java script é a parte inteligente 

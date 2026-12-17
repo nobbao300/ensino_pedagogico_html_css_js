@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projetos - Alunos 3º C</title>
     <link rel="stylesheet" href="style.css">
+    <script src="alunos-preview.js" defer></script>
     <style>
         .grid-alunos {
             display: grid;
@@ -55,6 +56,94 @@
         .voltar-container {
             margin-top: 25px;
         }
+
+        .simulador {
+            margin: 40px 0;
+            padding: 24px;
+            border-radius: 10px;
+            background: rgba(30, 41, 59, 0.85);
+            color: #f8fafc;
+        }
+
+        .simulador h2 {
+            margin-top: 0;
+        }
+
+        .simulador-layout {
+            display: grid;
+            grid-template-columns: minmax(240px, 1fr) minmax(320px, 1.7fr);
+            gap: 24px;
+        }
+
+        .simulador-controles {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .area-arquivo {
+            display: block;
+            padding: 18px;
+            border: 2px dashed #94a3b8;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .area-arquivo.arrastando {
+            border-color: #f8fafc;
+            background: rgba(148, 163, 184, 0.15);
+        }
+
+        .area-arquivo strong,
+        .area-arquivo span {
+            display: block;
+        }
+
+        .area-arquivo input {
+            display: block;
+            max-width: 100%;
+            margin-top: 10px;
+        }
+
+        .estado-arquivo {
+            margin: 8px 0 0;
+            color: #cbd5e1;
+        }
+
+        .simulador-visualizacao iframe {
+            display: block;
+            width: 100%;
+            min-height: 460px;
+            border: 0;
+            border-radius: 8px;
+            background: white;
+        }
+
+        .simulador-visualizacao h3 {
+            margin-top: 0;
+        }
+
+        .simulador button {
+            align-self: flex-start;
+            padding: 10px 16px;
+            border: 0;
+            border-radius: 6px;
+            background: #991b1b;
+            color: white;
+            font: inherit;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .simulador button:hover {
+            background: #b91c1c;
+        }
+
+        @media (max-width: 760px) {
+            .simulador-layout {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
 <body>
@@ -72,6 +161,36 @@
     </header>
 
     <main class="container">
+        <section class="simulador" aria-labelledby="titulo-simulador">
+            <h2 id="titulo-simulador">Simulador de HTML e CSS</h2>
+            <p>Escolha ou arraste um arquivo HTML para ver a página. Depois adicione um CSS para aplicar o visual. Os arquivos .txt dos alunos também são aceitos. A prévia não executa JavaScript nem carrega recursos externos.</p>
+            <div class="simulador-layout">
+                <div class="simulador-controles">
+                    <div>
+                        <label class="area-arquivo" for="arquivo-html" data-tipo="html">
+                            <strong>1. Arquivo HTML</strong>
+                            <span>Selecione ou arraste .html, .htm ou .txt</span>
+                            <input id="arquivo-html" type="file" accept=".html,.htm,.txt,text/html,text/plain">
+                        </label>
+                        <p id="estado-html" class="estado-arquivo" role="status">Nenhum HTML selecionado.</p>
+                    </div>
+                    <div>
+                        <label class="area-arquivo" for="arquivo-css" data-tipo="css">
+                            <strong>2. Arquivo CSS</strong>
+                            <span>Selecione ou arraste .css ou .txt</span>
+                            <input id="arquivo-css" type="file" accept=".css,.txt,text/css,text/plain">
+                        </label>
+                        <p id="estado-css" class="estado-arquivo" role="status">Nenhum CSS selecionado.</p>
+                    </div>
+                    <button id="resetar-simulador" type="button">Resetar simulador</button>
+                </div>
+                <div class="simulador-visualizacao">
+                    <h3>Prévia da página</h3>
+                    <iframe id="previa-aluno" title="Prévia do HTML e CSS selecionados" sandbox="" referrerpolicy="no-referrer"></iframe>
+                </div>
+            </div>
+        </section>
+
         <div class="grid-alunos">
 
             <!-- ALUNO 1 -->
@@ -120,6 +239,220 @@
             </div>
 
         </div>
+
+        <section aria-labelledby="caluzinha-jogos">
+            <h2 id="caluzinha-jogos">Alunos Caluzinha 1° Jogos</h2>
+            <p>Atividades de HTML e CSS enviadas em 15 e 16 de dezembro de 2026.</p>
+            <div class="grid-alunos">
+            <div class="card-aluno">
+                <div>
+                    <h3>Samuel</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_samuel_html_667a0452.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Samuel</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_samuel_html_667a0453.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>CLEVERTON:1JOGOS</h3>
+                    <p>Turma: Caluzinha 1° Jogos · Conceitos HTML/CSS · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_cleverton-1jogos_conceitos_667a0472.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Josecaiosousaaraujo1jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · Conceitos HTML/CSS · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_josecaiosousaaraujo1jogos_conceitos_667a04b6.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Luan Gabriel  1jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_luan-gabriel-1jogos_html_860f5974.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Isnara Kelly</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_isnara-kelly_html_860f5982.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Cleverton 1jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_cleverton-1jogos_html_860f5a05.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Samuel</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_samuel_html_860f5a2d.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Samuel 1 jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_samuel-1-jogos_html_860f5a2e.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>José Caio</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_jose-caio_html_860f5a3c.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>José Caio</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_jose-caio_html_860f5a3d.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Arlyson santos Silva 1 jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_arlyson-santos-silva-1-jogos_html_860f5a3e.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Arlyson santos Silva 1 jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_arlyson-santos-silva-1-jogos_html_860f5a3f.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Kleydson 1jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_kleydson-1jogos_html_860f5a4d.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Cristiano Everton 1jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 15/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-15_cristiano-everton-1jogos_html_63e65e5b.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Weverton (envio: meu-primeiro-texto)</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_meu-primeiro-texto_html_cc9869da.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Nome não informado (meu-primeiro-texto)</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_meu-primeiro-texto_css_cc9869e8.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Weverton</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_weverton_css_cc986a23.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Luan Gabriel</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_luan-gabriel_css_cc986a24.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Cleverton 1°jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_cleverton-1-jogos_css_cc986b09.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Samuel 1 jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_samuel-1-jogos_css_cc986b0a.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Raul jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · HTML · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_raul-jogos_html_cc988576.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Raul jogos</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_raul-jogos_css_cc988577.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Maria Vitória .</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_maria-vitoria_css_ed859962.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Maria Vitória .</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_maria-vitoria_css_ed859963.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+
+            <div class="card-aluno">
+                <div>
+                    <h3>Maria Vitória .</h3>
+                    <p>Turma: Caluzinha 1° Jogos · CSS · 16/12/2026</p>
+                </div>
+                <a href="alunos caluzinha 1 jogos/2026-12-16_maria-vitoria_css_ed859964.txt" download class="btn-download">Clique aqui para baixar o txt</a>
+            </div>
+            </div>
+        </section>
     </main>
 
     <footer>

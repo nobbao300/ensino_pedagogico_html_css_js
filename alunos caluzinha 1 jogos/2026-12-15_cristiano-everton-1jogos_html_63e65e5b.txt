@@ -1,0 +1,11 @@
+<body>
+ <h1>CristianoEverton1 jogos!</h1>
+ <p>Esta é a minha primeira página HTML.</p>
+ <img src="https://www.exemplo.com/imagem.jpg"
+ alt="Descrição da imagem">
+ <a href="https://www.google.com">
+ Acessar um site
+ </a>
+</body>
+</html>
+2. Entendendo cada parte do código
